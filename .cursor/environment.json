@@ -1,0 +1,4 @@
+{
+	"name": "wordpress_ynh (YunoHost package)",
+	"install": "bash ./.cursor/install.sh"
+}
